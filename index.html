@@ -153,13 +153,6 @@
         box-shadow: 0 8px 24px rgba(124, 16, 25, 0.45);
       }
       .btn:hover, .btn:focus-visible { background: var(--rose-bright); }
-      .step-tag {
-        margin-top: 1.6rem;
-        font-size: 0.85rem;
-        letter-spacing: 0.14em;
-        text-transform: uppercase;
-        color: var(--cream-dim);
-      }
 
       /* ---------- sections ---------- */
       section.block { padding: 3.5rem 0 1rem; }
@@ -268,15 +261,6 @@
       .player-row .pname { font-weight: 700; }
       .player-row .pdesc { color: var(--cream-dim); font-size: 0.95rem; display: block; }
 
-      .note {
-        border: 1px dashed rgba(240, 231, 201, 0.45);
-        border-radius: 14px;
-        padding: 1rem 1.2rem;
-        color: var(--cream-dim);
-        font-size: 0.98rem;
-      }
-      .note strong { color: var(--moon-pale); }
-
       /* ---------- rules ---------- */
       .rules-list {
         list-style: none;
@@ -310,46 +294,6 @@
       .diagram svg { width: 100%; max-width: 300px; height: auto; display: block; }
       .diagram .cap { font-size: 0.88rem; color: var(--cream-dim); margin-top: 0.4rem; }
 
-      /* ---------- plan ---------- */
-      .plan-list {
-        list-style: none;
-        margin: 1.8rem 0 0;
-        padding: 0;
-        max-width: 44rem;
-      }
-      .plan-list li {
-        display: flex;
-        gap: 1rem;
-        align-items: baseline;
-        padding: 0.65rem 0;
-        border-bottom: 1px solid rgba(244, 236, 216, 0.14);
-        color: var(--cream-dim);
-      }
-      .plan-list li:last-child { border-bottom: 0; }
-      .plan-list .dot {
-        width: 13px; height: 13px;
-        border-radius: 50%;
-        border: 2px solid var(--line);
-        flex: none;
-        position: relative;
-        top: 1px;
-      }
-      .plan-list li.done { color: var(--cream); }
-      .plan-list li.done .dot {
-        background: var(--moon-pale);
-        border-color: var(--moon-pale);
-        box-shadow: 0 0 10px rgba(240, 231, 201, 0.6);
-      }
-      .plan-list .status {
-        margin-left: auto;
-        font-size: 0.82rem;
-        letter-spacing: 0.1em;
-        text-transform: uppercase;
-        color: var(--cream-dim);
-        flex: none;
-      }
-      .plan-list li.done .status { color: var(--moon-pale); }
-
       footer {
         padding: 3.5rem 0 3rem;
         text-align: center;
@@ -379,12 +323,10 @@
       </div>
 
       <p class="credit">
-        A game by <strong>Mehak Jay</strong>. I built it slowly with
-        <strong class="rose-word">Moon</strong>, my coauthor and mascot.
+        Created by <strong>Mehak Jay</strong> and <strong class="rose-word">Moon</strong>
       </p>
 
       <a class="btn" href="#board">See the board</a>
-      <p class="step-tag">Step 1: the board and the rules</p>
     </header>
 
     <main class="wrap">
@@ -417,10 +359,8 @@
                 height="1600"
               />
               <div class="bubble">
-                <span class="who">Moon, your coauthor</span>
-                I sit right here next to the board and watch every game.
-                When someone wins, I pop up and celebrate. For now, just look
-                at the board and read the rules below.
+                <span class="who">Moon</span>
+                I sit next to the board and watch the game.
               </div>
             </div>
 
@@ -442,11 +382,6 @@
               </div>
             </div>
 
-            <p class="note">
-              <strong>Where we are:</strong> this is Step 1, so today the board is
-              just for looking. You cannot click to place stones yet. That comes in
-              Step 3, after the look and feel in Step 2.
-            </p>
           </div>
         </div>
       </section>
@@ -532,29 +467,12 @@
         </ol>
       </section>
 
-      <!-- ================= THE PLAN ================= -->
-      <section class="block" id="plan">
-        <h2>Our Build Plan</h2>
-        <p class="lede">
-          We are building this game together, one small piece at a time.
-          Here is the full plan, so you can see where this step fits.
-        </p>
-        <ol class="plan-list">
-          <li class="done"><span class="dot"></span> The board and the rules <span class="status">You are here</span></li>
-          <li><span class="dot"></span> Look and feel: night sky, roses, the moon <span class="status">Next</span></li>
-          <li><span class="dot"></span> Click to place a stone</li>
-          <li><span class="dot"></span> Taking turns, two players</li>
-          <li><span class="dot"></span> Winning with five in a row</li>
-          <li><span class="dot"></span> Captures: trapping pairs</li>
-          <li><span class="dot"></span> Winning by captures, score, and play again</li>
-          <li><span class="dot"></span> Polish, and put it on GitHub</li>
-        </ol>
-      </section>
     </main>
 
     <footer>
       <span class="serif">Pente, under the moon</span>
-      Made by Mehak Jay with Moon, coauthor and mascot.
+      Created by Mehak Jay and Moon.<br />
+      The dog is Moon, the mascot.
     </footer>
 
     <script>

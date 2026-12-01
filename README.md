@@ -18,15 +18,10 @@ Built by Mehak Jay and Moon.
 4. To capture, sandwich two of your opponent's stones between two of yours in a row. Those two stones come off the board.
 5. Capture five pairs to win that way too.
 
-## Where it is now
-
-Step 1 only: the board and the rules. No stone placement yet.
-
-Open `index.html` in a browser to see it.
 
 ## Two versions
 
-1. Java console version, coming next. That is where the logic will live.
+1. Java console version.
 2. Web version, open `index.html` in a browser.
 
 ## Play by:

@@ -24,6 +24,11 @@ Step 1 only: the board and the rules. No stone placement yet.
 
 Open `index.html` in a browser to see it.
 
+## Two versions
+
+1. Java console version, coming next. That is where the logic will live.
+2. Web version, open `index.html` in a browser.
+
 ## Play by:
 
 2. Clicking to place a stone

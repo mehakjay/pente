@@ -25,11 +25,11 @@ public class Pente {
         // check if the row and column are on the board
         if (row < 0 || row > 18 || col < 0 || col > 18) {
             System.out.println("Out of bounds. Use 0 to 18.");
-            // if the spot is empty put an M there, M means moon stone
         } else if (board[row][col] == '.') {
+            // if the spot is empty put an M there, M means moon stone
             board[row][col] = 'M';
-            // if not empty say it is taken
         } else {
+            // if not empty say it is taken
             System.out.println("That spot is taken. Try again.");
         }
 

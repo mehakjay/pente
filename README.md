@@ -1,14 +1,9 @@
-# Pente (Under The Moon)
-
+# Pente 
 Created a Pente strategy board game.
 
 ## What it is
 
 Pente is a two player board game. You place stones on the board, one at a time, and try to get five in a row. You can also win by capturing five pairs of your opponent's stones.
-
-My version is moon themed, with my signature color scheme: night blue sky, deep red roses, cream text, and a pale moon. Moon, my Australian Shepherd/corgi, is the mascot.
-
-Built by Mehak Jay and Moon.
 
 ## How to play
 
